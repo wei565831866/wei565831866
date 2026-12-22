@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @wei565831866
+- 👋 Hi, I’m @wei565831866,HAM Call Sign:BA4TVS
 - 👀 I’m interested in embedded development
 - 🌱 I’m currently learning ...knowledge is boundless
 - 💞️ I’m looking to collaborate on PIC/STM32
